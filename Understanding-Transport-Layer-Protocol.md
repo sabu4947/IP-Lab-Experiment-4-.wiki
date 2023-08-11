@@ -65,7 +65,7 @@ f) Plot the RTT graph using Wireshark.
 ![Graph](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/b6f598ae-7841-40a1-95f1-beb123d8af27)
 
 
-What is the length of each of the first six TCP segments (HTTP POST)?
+g.) What is the length of each of the first six TCP segments (HTTP POST)?
 
 The length of first 6 TCP packet segments are 565, 1460, 1147,892, 892, 892
 
@@ -74,7 +74,9 @@ The length of first 6 TCP packet segments are 565, 1460, 1147,892, 892, 892
 
 h) Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?
 
+Once we have the "TCP.ANALYSIS.RETRANSMISSION" filter applied, we can begin to see how many retransmissions we’re seeing in the trace.
 
+![tcp retransmission](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/b87d7669-63d1-47e4-90fe-5a44141f3e7a)
 
 
 
