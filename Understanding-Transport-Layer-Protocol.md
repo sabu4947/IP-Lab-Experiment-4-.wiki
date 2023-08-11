@@ -1,3 +1,7 @@
+
+                                                                 TCP 
+
+
 1. Open the pcap file “tcp” in Wireshark to answer the following questions.
 
 a. What is the IP address and TCP port number used by the client computer (source) that is transferring the file to gaia.cs.umass.edu?
@@ -59,6 +63,18 @@ f) Plot the RTT graph using Wireshark.
 
 
 ![Graph](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/b6f598ae-7841-40a1-95f1-beb123d8af27)
+
+
+What is the length of each of the first six TCP segments (HTTP POST)?
+
+The length of first 6 TCP packet segments are 565, 1460, 1147,892, 892, 892
+
+![http post length](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/701f9ce8-71e8-4db9-9489-4a0d11bb8898)
+
+
+h) Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?
+
+
 
 
 
