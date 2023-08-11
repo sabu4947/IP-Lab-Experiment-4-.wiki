@@ -108,6 +108,12 @@ m) What is the protocol number for UDP? Give your answer in both hexadecimal and
    The protocol number for UDP is 17.
    In hexadecimal it is 0x11.
 
+![udp protocol1](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/27efe53e-857a-49c0-ba35-ca6271093bdc)
+
+
+![udp protocol2](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/30471e0f-6c41-4972-9cf6-d60a3295fc28)
+
+
 
 n) Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in response to a first packet, the sender of the first packet should be the destination of the second packet). Describe the relationship between the port numbers in the two packets.
 
