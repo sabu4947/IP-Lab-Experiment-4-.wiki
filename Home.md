@@ -24,6 +24,41 @@ As per the screenshot given below, it is found that the
 
 c. What is the sequence number of the TCP SYN segment that is used to initiate the TCP connection between the client computer and gaia.cs.umass.edu? What is it in the segment that identifies the segment as a SYN segment?
 
+As per the screenshot given below, it is found that the
+* sequence number - 0
+* SYN segment  - 1
+
+
+![syn seq](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/9920ee2b-c401-424a-ae1a-6fe18aa3949f)
+
+d) What is the sequence number of the SYNACK segment sent by gaia.cs.umass.edu to the client computer in reply to the SYN? What is the value of the Acknowledgement field in the SYNACK segment? How did gaia.cs.umass.edu determine that value? What is it in the segment that identifies the segment as a SYNACK segment?
+
+The sequence number of the SYNACK segment sent is 0.
+The value of ACK in SYNACK segment is 1.
+
+
+![seq ack](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/b8a3e17c-0cd6-40b8-961e-01778ac15d55)
+
+
+If SYN & ACK packets have been sent then in the SYNACK segment both the SYN & ACK flags will be set to 1
+The SYN,ACK flag identifies it is a SYNACK segment
+
+
+![syn ack](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/a6511d98-c048-4768-990f-e30c9541c3eb)
+
+
+e) What is the sequence number of the TCP segment containing the HTTP POST command? Note that in order to find the POST command, you’ll need to dig into the packet content field at the bottom of the Wireshark window, looking for a segment with a “POST” within its DATA field.
+
+In order to find the SEQ number of the POST command , we need to see the SEQ number of the first transferred packet which had the data .
+
+
+![seq](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/91841e53-f3d8-4f1a-89bd-68de9387e524)
+
+
+
+
+
+
 
 
 
