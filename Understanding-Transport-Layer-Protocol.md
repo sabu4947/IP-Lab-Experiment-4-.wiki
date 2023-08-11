@@ -61,7 +61,32 @@ f) Plot the RTT graph using Wireshark.
 ![Graph](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/b6f598ae-7841-40a1-95f1-beb123d8af27)
 
 
-g). What is the length of each of the first six TCP segments (HTTP POST)?
+
+I) What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
+
+Throughput = Total amount of data transferred / Total amount of time
+
+The final value of ACK packet is 164091 , so the total amount of data transferred is 164091
+
+
+![throughput](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/c02862ec-9d52-401c-9c55-5a0f32abc322)
+
+
+Time of first packet since reference is 0.026477000
+
+
+![time since first packet](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/68ed9bdd-127e-427d-b61c-001db8a7d35b)
+
+
+Time of last packet since reference is 5.455830000
+
+
+![time since last packet](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/71a91c33-45b4-422d-91a6-198a9f7fef73)
+
+Throughput = 164090/(5.455830000 – 0.026477000)
+ 
+           = 302222 bytes => 30 kilobytes per second
+
 
 
 
