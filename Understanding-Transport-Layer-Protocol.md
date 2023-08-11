@@ -78,6 +78,10 @@ Once we have the "TCP.ANALYSIS.RETRANSMISSION" filter applied, we can begin to s
 
 ![tcp retransmission](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/b87d7669-63d1-47e4-90fe-5a44141f3e7a)
 
+![stevens](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/42ee1762-d6dc-4f0d-9f33-13ef4d304b72)
+
+The sequence numbers are increasing, so there is no retransmitted segments
+
 
 
 I) What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
