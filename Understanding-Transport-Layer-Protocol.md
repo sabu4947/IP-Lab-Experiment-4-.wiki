@@ -112,6 +112,13 @@ m) What is the protocol number for UDP? Give your answer in both hexadecimal and
 n) Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in response to a first packet, the sender of the first packet should be the destination of the second packet). Describe the relationship between the port numbers in the two packets.
 
 
+When 4334 is the source port, the destination port is 161 in request. To be precise, it is the vice versa.
+
+
+![port numbers](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/3fdcf0db-6324-4ac8-bdbb-7686b9803577)
+
+
+
 
 
 
