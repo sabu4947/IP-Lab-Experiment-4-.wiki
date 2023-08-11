@@ -103,6 +103,15 @@ j) Select one UDP packet from your trace. From this packet, determine how many f
 
 k) By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header fields.
 
+To calculate the length(in bytes), Actual Length - UDP payload(in bytes) 58-50 = 8
+
+
+![Screenshot 2023-08-11 221036](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/5092621f-89ce-4b50-8206-971084a9d2ad)
+
+
+![11-08](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/6f3e697c-1c84-41a5-9b7a-b37cf66439b5)
+
+
 
 m) What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation.
 
