@@ -55,6 +55,13 @@ In order to find the SEQ number of the POST command , we need to see the SEQ num
 ![seq](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/91841e53-f3d8-4f1a-89bd-68de9387e524)
 
 
+f) Plot the RTT graph using Wireshark.
+
+
+![Graph](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/b6f598ae-7841-40a1-95f1-beb123d8af27)
+
+
+
 
 
 
