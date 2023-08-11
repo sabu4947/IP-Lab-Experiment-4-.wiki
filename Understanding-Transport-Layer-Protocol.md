@@ -101,6 +101,9 @@ j) Select one UDP packet from your trace. From this packet, determine how many f
 ![udp 1](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/20781f77-73cb-4e41-bef8-02b91e15785a)
 
 
+k) By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header fields.
+
+
 m) What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation.
 
    Solution;
