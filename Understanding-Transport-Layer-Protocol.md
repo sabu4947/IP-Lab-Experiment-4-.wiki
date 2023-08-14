@@ -64,6 +64,9 @@ f) Plot the RTT graph using Wireshark.
 
 ![Graph](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/b6f598ae-7841-40a1-95f1-beb123d8af27)
 
+![rtt](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/89c0f018-b8bc-41f0-b305-d320bd2233f9)
+
+
 
 g.) What is the length of each of the first six TCP segments (HTTP POST)?
 
