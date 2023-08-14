@@ -78,7 +78,7 @@ Once we have the "TCP.ANALYSIS.RETRANSMISSION" filter applied, we can begin to s
 
 ![tcp retransmission](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/b87d7669-63d1-47e4-90fe-5a44141f3e7a)
 
-![stevens](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/42ee1762-d6dc-4f0d-9f33-13ef4d304b72)
+![14082023](https://github.com/sabu4947/IP-Lab-Experiment-4-/assets/54542719/435f34e5-f99f-4868-982b-eb29c57ac1bf)
 
 The sequence numbers are increasing, so there is no retransmitted segments
 
